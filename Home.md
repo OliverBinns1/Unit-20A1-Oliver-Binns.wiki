@@ -1,6 +1,6 @@
 Without certain procedures and tools to use in management and security of computer systems, we would be at great vulnerability to data breaches, random downtime, with a lot of systems being fundamental in the operation of businesses or government organisations it is important that these systems remain secure, online and stable.
 
-IT tools used in support and maintenance of computing hardware/software:
+## IT tools used in support and maintenance of computing hardware/software:
 
 monitoring: monitoring tools allow IT professionals to get a quick and easy read out of problems, these systems will constantly monitor the state of certain systems allowing the people working on them to know when a problem occurs and what type of problem it is, helping to detect these problems early on can prevent larger issues happening and ensure that the system can be back up and running as soon as possible.
 
@@ -16,7 +16,7 @@ automation for updates or anti virus: it isn't ideal to send your tech guys arou
 
 these are all important for system stability, and security these should all be considered when planning your maintenance and security 
 
-the activities are good and solid, we know what to do to secure and keep our systems online, but what tools specifically can we use?
+## the activities are good and solid, we know what to do to secure and keep our systems online, but what tools specifically can we use?
 
 anti-malware: anti malware is used to protect our systems from viruses or other forms of malicious software, these should be updated regularly to avoid any malware getting past the system, a common one to use is malware bytes a free anti malware with a paid option that improves functionality especially in bigger systems.
 
