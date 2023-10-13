@@ -4,5 +4,5 @@ anti-malware: anti malware is used to protect our systems from viruses or other 
 
 firewall: firewalls can be used to block incoming connections that are unauthorised, this is important to stop DDoS attacks organisations typically only allow a set amount of IPs to be allowed access and block any others, firewall policies should be regularly updated to block communications from known dangerous IPs such as known scammers, known ddosers etc.
 
-Security policies: a company security policy should be created and every employee should be in recognition of this policy, it should outline what can and cannot be done, expectations of the staff towards security in a digital setting, harsh punishments should be given for being in violation of these policies.
+
 
