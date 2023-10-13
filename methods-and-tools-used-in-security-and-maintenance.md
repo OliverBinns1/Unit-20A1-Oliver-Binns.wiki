@@ -14,4 +14,6 @@ data backup and recovery: in case of a failure of a storage device, you may find
 
 automation for updates or anti virus: it isn't ideal to send your tech guys around manually updating everything whenever there is a new update, because of the quantity of different software's a company or organisation may use, you could really be constantly updating things around the clock, therefore it is ideal for an automatic process to be setup in which every so often on a routine all software's are updated, saving you time in the long run.
 
-these are all important for system stability, and security these should all be considered when planning your maintenance and security.
+Security policies: a company security policy should be created and every employee should be in recognition of this policy, it should outline what can and cannot be done, expectations of the staff towards security in a digital setting, harsh punishments should be given for being in violation of these policies.
+
+these are all important for system stability and security, these should all be considered when planning your maintenance and security.
