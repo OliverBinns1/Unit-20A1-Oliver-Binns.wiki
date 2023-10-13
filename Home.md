@@ -14,13 +14,4 @@ data backup and recovery: in case of a failure of a storage device, you may find
 
 automation for updates or anti virus: it isn't ideal to send your tech guys around manually updating everything whenever there is a new update, because of the quantity of different software's a company or organisation may use, you could really be constantly updating things around the clock, therefore it is ideal for an automatic process to be setup in which every so often on a routine all software's are updated, saving you time in the long run.
 
-these are all important for system stability, and security these should all be considered when planning your maintenance and security 
-
-## the activities are good and solid, we know what to do to secure and keep our systems online, but what tools specifically can we use?
-
-anti-malware: anti malware is used to protect our systems from viruses or other forms of malicious software, these should be updated regularly to avoid any malware getting past the system, a common one to use is malware bytes a free anti malware with a paid option that improves functionality especially in bigger systems.
-
-firewall: firewalls can be used to block incoming connections that are unauthorised, this is important to stop DDoS attacks organisations typically only allow a set amount of IPs to be allowed access and block any others, firewall policies should be regularly updated to block communications from known dangerous IPs such as known scammers, known ddosers etc.
-
-Security policies: a company security policy should be created and every employee should be in recognition of this policy, it should outline what can and cannot be done, expectations of the staff towards security in a digital setting, harsh punishments should be given for being in violation of these policies.
-
+these are all important for system stability, and security these should all be considered when planning your maintenance and security.
