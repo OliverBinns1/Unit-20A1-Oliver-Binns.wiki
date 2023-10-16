@@ -19,3 +19,23 @@ password management tool negative: people may become too used to using it and do
 system and disk cleaners positive: cleans your system from unneeded files and will free up space and make the computer more responsive.
 
 system and disk cleaners negative: risk of deleting cache data that is actually needed.
+
+monitoring positive: can show system diagnostics quickly, and show you if anything has gone wrong.
+
+monitoring negative: will idly take up system resources. 
+
+troubleshooting positive: will show you problems with certain hardware/software and can be a good first step to resolving a problem.
+
+troubleshooting negative: these tools are usually very basic and will only find certain problems, and if they have found them will only try basic fixes to try and get them working again, these are not suited for in-depth problems.
+
+updates and patches positive: will keep the system and software's up to date with the latest security and performance fixes.
+
+updates and patches negative: could possibly remove features you wanted, or change things you don't like, and can sometimes introduce new issues.
+
+automation for updates positive: will ensure that the latest patches are always downloaded when they come out, you'll never be using outdated versions of the software.
+
+automation for updates negative: can randomly update when you are doing something if it doesn't have the option to delay the update, causing you to be interrupted or even lose your work. 
+
+security policies for staff positive: tells staff what they can and cannot do when interacting with the computing systems, it should outline the fact that they should not be able to download anything as it may be dangerous not only to the computer but to the whole system etc etc.
+
+security policies for staff negative: could possibly restrict what they can and cannot do for no inherent reason, although this is very unlikely to restrict an action that they are justified in doing because it is written by a human mistakes and loopholes can occur in a policy guideline.
