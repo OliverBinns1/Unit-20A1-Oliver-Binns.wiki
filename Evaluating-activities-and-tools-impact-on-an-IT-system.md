@@ -8,9 +8,9 @@ firewall positive: will block out unauthorised connections and can be quickly re
 
 firewall negative: it can possibly block legitimate traffic if it isn't set up properly.
 
-backup and recovery positive: ensures that data can be recovered after a serious failure and this data will be fairly up to date
+backup and recovery positive: ensures that data can be recovered after a serious failure and this data will be fairly up to date.
 
-backup and recovery negative: will require a lot of storage space and system resources, possibly costing a lot of money
+backup and recovery negative: will require a lot of storage space and system resources, possibly costing a lot of money.
 
 password management tool positive: can store users passwords so they cant really forget them it may even autofill passwords depending on the specific software.
 
