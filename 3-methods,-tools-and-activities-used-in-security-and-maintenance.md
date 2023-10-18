@@ -17,3 +17,5 @@ automation for updates or anti virus: it isn't ideal to send your tech guys arou
 Security policies: a company security policy should be created and every employee should be in recognition of this policy, it should outline what can and cannot be done, expectations of the staff towards security in a digital setting, harsh punishments should be given for being in violation of these policies.
 
 these are all important for system stability and security, these should all be considered when planning your maintenance and security.
+
+Incident management: a logical set of steps and precautions that are employed to prevent and resolve incidents that occur, these can take time and experience to produce, but will ultimately be beneficial in case of an incident.
