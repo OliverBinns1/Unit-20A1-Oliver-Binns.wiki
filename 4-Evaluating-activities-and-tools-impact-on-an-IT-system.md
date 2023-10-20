@@ -39,3 +39,7 @@ automation for updates negative: can randomly update when you are doing somethin
 security policies for staff positive: tells staff what they can and cannot do when interacting with the computing systems, it should outline the fact that they should not be able to download anything as it may be dangerous not only to the computer but to the whole system etc etc.
 
 security policies for staff negative: could possibly restrict what they can and cannot do for no inherent reason, although this is very unlikely to restrict an action that they are justified in doing because it is written by a human mistakes and loopholes can occur in a policy guideline.
+
+incident management positive: you will be able to pre plan problems that occur and will have quick solutions lined up and ready to go 
+
+incident management negative: will take time to plan and time is money (but the positives way outweigh the negatives)
